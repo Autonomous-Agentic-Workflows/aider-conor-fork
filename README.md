@@ -1,3 +1,5 @@
+> Imported copy of [Aider-AI/aider](https://github.com/Aider-AI/aider) by Aider-AI, kept for reference.
+
 <p align="center">
     <a href="https://aider.chat/"><img src="https://aider.chat/assets/logo.svg" alt="Aider Logo" width="300"></a>
 </p>
