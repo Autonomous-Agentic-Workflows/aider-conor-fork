@@ -85,7 +85,7 @@ protobuf==6.33.5
     # via
     #   -c requirements/common-constraints.txt
     #   streamlit
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via
     #   -c requirements/common-constraints.txt
     #   streamlit
